@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Licence (LLR) | DL Solutions</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .service-header {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            padding: 100px 0 60px;
+            text-align: center;
+        }
+        
+        .service-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 30px;
+            text-decoration: none;
+        }
+        
+        .back-btn i {
+            margin-right: 8px;
+        }
+        
+        .service-content {
+            padding: 60px 0;
+        }
+        
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 40px;
+        }
+        
+        .requirements {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        
+        .requirements h2 {
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+        
+        .requirements ul {
+            list-style-position: inside;
+        }
+        
+        .requirements li {
+            margin-bottom: 10px;
+        }
+        
+        .form-container {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 100px;
+        }
+        
+        .form-container h3 {
+            margin-bottom: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-container {
+                position: static;
+                margin-top: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation (same as homepage) -->
+    <nav>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-car"></i>
+                <span>DL</span>Solutions
+            </div>
+            <div class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#services">Services</a>
+                <a href="../index.html#process">Process</a>
+                <a href="../index.html#contact">Contact</a>
+            </div>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Service Header -->
+    <section class="service-header">
+        <div class="container">
+            <a href="../index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Home
+            </a>
+            <h1>Learning Licence (LLR)</h1>
+            <p>Apply for your learner's driving licence</p>
+        </div>
+    </section>
+
+    <!-- Service Content -->
+    <section class="service-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="requirements">
+                    <h2>Requirements</h2>
+                    <ul>
+                        <li>Minimum age: 16 years for motorcycles, 18 years for other vehicles</li>
+                        <li>Duly filled application form</li>
+                        <li>Proof of address (Aadhaar)</li>
+                        <li>3 passport-size photographs</li>
+                    </ul>
+                    
+                    
+                </div>
+                
+                <div class="form-container">
+                    <h3>Ready to Apply?</h3>
+                    <p>Click below to access the application form</p>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeotxJP5_18mnSSnpYjXbtHCo9Fhle-C5Lb3hgl9KoX_oBmrA/viewform?usp=dialog" class="btn" target="_blank" style="display: block; text-align: center; margin-top: 30px;">
+                        Open Application Form <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <div style="margin-top: 30px; background: rgba(67, 97, 238, 0.1); padding: 20px; border-radius: 10px;">
+                        <h4>Need Help?</h4>
+                        <p><i class="fas fa-phone"></i> +91 8190917254</p>
+                        <p><i class="fas fa-envelope"></i> drivenestdlsolutions@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as homepage) -->
+    <footer>
+        <div class="container">
+            <p>MADE WITH ❤️ BY DL SOLUTIONS</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
