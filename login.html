@@ -3,21 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
-    <link rel="stylesheet" href="login.css">
+    <title>Login | Secure Access</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
     <div class="container">
         <div class="form-box">
-            <h2>Login</h2>
-        <form action="login.php" method="post">
+            <h2>Welcome Back</h2>
+            <form action="login.php" method="post">
                 <div class="input-group">
                     <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    <i class="fas fa-envelope"></i>
                 </div>
                 <div class="input-group">
                     <label for="password">Password</label>
-            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                    <i class="fas fa-lock"></i>
                 </div>
                 <button type="submit" class="btn">Login</button>
                 <p class="switch-form">
